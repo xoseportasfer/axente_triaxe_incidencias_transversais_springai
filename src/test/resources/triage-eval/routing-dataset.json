@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "id": "incident-auth-p1",
+      "urgencia": "alta",
+      "impacto": "alto",
+      "tipoProblema": "incidente",
+      "dominioTecnico": "autenticacion",
+      "equiposSugeridos": [],
+      "expectedPrioridad": "P1",
+      "expectedEquipo": "IAM Platform"
+    },
+    {
+      "id": "consulta-baja-p4",
+      "urgencia": "baja",
+      "impacto": "bajo",
+      "tipoProblema": "consulta",
+      "dominioTecnico": "otro",
+      "equiposSugeridos": [],
+      "expectedPrioridad": "P4",
+      "expectedEquipo": "Mesa de soporte transversal"
+    },
+    {
+      "id": "prefiere-equipo-sugerido",
+      "urgencia": "media",
+      "impacto": "medio",
+      "tipoProblema": "cambio",
+      "dominioTecnico": "plataforma",
+      "equiposSugeridos": ["IAM Custom"],
+      "expectedPrioridad": "P3",
+      "expectedEquipo": "IAM Custom"
+    },
+    {
+      "id": "mensajeria-mapped",
+      "urgencia": "baja",
+      "impacto": "bajo",
+      "tipoProblema": "consulta",
+      "dominioTecnico": "mensajeria",
+      "equiposSugeridos": [],
+      "expectedPrioridad": "P4",
+      "expectedEquipo": "Messaging Platform"
+    }
+  ]
+}

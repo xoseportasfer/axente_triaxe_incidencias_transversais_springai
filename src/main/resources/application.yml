@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: spring-ai-triaxe-incidencias
+  ai:
+    ollama:
+      chat:
+        model: mistral
+        options:
+          temperature: 0.0
+
+triage:
+  workflow:
+    recursion-limit: 30
+    max-retries-per-agent: 1
+    phases:
+      - normalizador_ticket
+      - clasificador_ticket
+      - priorizador_enrutador_ticket
+    output-file: resultados_agente_triaxe_incidencias.md
+    default-ticket-channel: portal
+    default-ticket-payload: No tenemos acceso al portal corporativo. Usuarios de ventas reportan timeout desde las 08:10 y errores 502 intermitentes. Impacta alta operativa.
+    cli-enabled: false
+    confidence-threshold: 0.65
+    retry-initial-backoff-ms: 250
+    retry-backoff-multiplier: 2
